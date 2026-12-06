@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">忍者动作录制器</string>
+    <string name="accessibility_description">记录可访问界面中的点击事件，并通过无障碍手势回放。游戏自绘画面中的触摸可能无法被记录。</string>
+</resources>
